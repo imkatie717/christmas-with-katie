@@ -1,0 +1,100 @@
+.kw {position:absolute;inset:0;z-index:40;pointer-events:none;font:14px/1.6 "Microsoft YaHei",sans-serif;color:#eff7ff}
+.kw button {pointer-events:auto;min-width:0;letter-spacing:normal;font:inherit;cursor:pointer;padding:7px 14px;border-radius:22px;border:1px solid #e8ca8688;color:#ffe8b0;background:#102949ed;box-shadow:0 5px 20px #02091e44}
+.kw button:hover,.kw button:focus-visible{border-color:#ffe5aa;background:#25476a}
+.kw button:disabled{opacity:.5;cursor:default}
+.kw .kw-launch{position:absolute;bottom:4%;right:3%;padding:11px 18px}
+.kw .kw-bubble{position:absolute;width:clamp(145px,17vw,240px);padding:12px 16px;text-align:left;background:linear-gradient(130deg,#23436be6,#081938ed);border-color:#b9e3ff66;border-radius:22px 22px 22px 4px;animation:kw-drift 6s ease-in-out infinite alternate;backdrop-filter:blur(9px)}
+.kw-bubble:after{content:"";position:absolute;bottom:-8px;left:8px;border-top:9px solid #172e50;border-right:12px solid transparent}
+.kw-bubble strong,.kw-bubble span{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.kw-bubble strong{font-size:12px;color:#f5d792}
+.kw-bubble span{color:#f2f8ff}
+.kw .kw-bubble:hover,.kw .kw-bubble:focus-visible{animation-play-state:paused}
+.kw .kw-slot0{left:5%;top:44%}.kw .kw-slot1{right:5%;top:49%;animation-delay:-4s}
+.kw .kw-slot2{left:9%;top:65%;animation-delay:-2s}.kw .kw-slot3{right:9%;top:69%;animation-delay:-5s}
+@keyframes kw-drift{from{transform:translate(-3px,-7px)}to{transform:translate(5px,9px)}}
+.kw dialog{pointer-events:auto;position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(450px,94vw);max-height:86dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #eacb8580;padding:20px;border-radius:22px;background:#0b1d38;color:#eef7ff;text-align:left;overflow-wrap:anywhere}
+.kw dialog::backdrop{background:#000b21b8;backdrop-filter:blur(5px)}
+.kw header,.kw footer{position:static;display:flex;align-items:center;justify-content:space-between;margin:8px 0;gap:6px;pointer-events:auto}
+.kw h2{color:#f9dfa3;font-size:21px;margin:0}
+.kw input,.kw textarea{display:block;box-sizing:border-box;width:100%;font:inherit;color:white;background:#142e51;padding:10px;border:1px solid #aaccff55;border-radius:10px;margin:8px 0}
+.kw article,.kw-note{margin:16px 0;padding:14px;border-radius:16px 16px 16px 3px;background:#183455}
+.kw article p{white-space:pre-wrap;margin:8px 0}
+.kw small{color:#bdd4ef}.kw strong,.kw-note{color:#ffe6ad}.kw code{display:block;user-select:all;word-break:break-all;margin:7px 0}
+.kw article button,.kw-note button{font-size:12px;padding:6px 12px}
+.kw [role=alert]{color:#ffcaca}
+@media(max-width:900px),(max-height:750px){
+.kw .kw-slot2,.kw .kw-slot3{display:none}
+.kw .kw-bubble{width:min(31vw,160px);font-size:12px;padding:6px 10px}
+.kw .kw-slot0{left:2%;top:52%}.kw .kw-slot1{right:2%;top:54%}
+.kw .kw-launch{top:8px;bottom:auto;left:10px;right:auto;font-size:12px;padding:5px 10px}
+}
+@media(max-height:580px){.kw .kw-bubble{display:none}}
+@media(prefers-reduced-motion:reduce){.kw .kw-bubble{animation:none}}
+/* Katie 祝福墙显示优化 */
+
+.kw {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100%;
+  height: 100dvh;
+  z-index: 2000 !important;
+  pointer-events: none;
+}
+
+.kw .kw-launch {
+  position: fixed !important;
+  right: 35px !important;
+  bottom: 35px !important;
+  top: auto !important;
+  left: auto !important;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  width: auto;
+  min-width: 175px;
+  padding: 15px 25px;
+
+  border-radius: 50px;
+  border: 1px solid #E9C77B;
+
+  background: rgba(12, 30, 59, 0.9);
+  color: #F5DDA0;
+
+  font-size: 15px;
+  letter-spacing: 1px;
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 0 20px rgba(233, 199, 123, 0.3),
+    0 0 40px rgba(131, 207, 255, 0.1);
+
+  cursor: pointer;
+  pointer-events: auto !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.kw .kw-launch:hover {
+  background: rgba(233, 199, 123, 0.25);
+  transform: translateY(-3px);
+}
+
+.kw .kw-bubble {
+  pointer-events: auto;
+}
+
+@media (max-width: 600px) {
+  .kw .kw-launch {
+    top: 12px !important;
+    left: 12px !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    min-width: 0;
+    padding: 9px 14px;
+    font-size: 11px;
+  }
+}

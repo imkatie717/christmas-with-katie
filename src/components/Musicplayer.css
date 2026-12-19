@@ -1,0 +1,23 @@
+
+.katie-vinyl-player {
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+.katie-vinyl-player audio {
+  display: block;
+  width: 170px;
+  height: 35px;
+  margin-bottom: 15px;
+}
+
+.katie-vinyl-player .katie-record-button {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.katie-record,
+.katie-record-control,
+.katie-tonearm {
+  pointer-events: none;
+}
