@@ -330,7 +330,7 @@ export default function App() {
         </p>
         <h1>Katie's Interactive Christmas Tree</h1>
         <p className="subtitle">
-          代码不Kt手搓的 幸福ing是kt手搓的.
+          🎇新年快乐！🎈.
         </p>
       </header>
 
@@ -343,11 +343,11 @@ export default function App() {
       <footer className="controls">
         <div className="greeting">
   <p className="greeting-title">
-    祝Katie和her friends！！
+    祝Katie 和 her friends！！
   </p>
   <p>继续有趣赤诚、安乐无忧~</p>
-  <p>上岸（喜欢的工作、心水的学校）、</p>
-  <p>去想去的地方、做自己。</p>
+  <p>找到方向、上岸（喜欢的工作、心水的学校）、</p>
+  <p>去想去的地方、做想成为的自己。</p>
 </div>
 
         <div className="button-group">
@@ -367,8 +367,9 @@ export default function App() {
         </div>
 
         <p className="hint">
-          made by Katie with heart
-          世界不能没有AI，就像世界不能没有ai“爱”。/冬天来了，春天还会远吗？
+          世界不能没有AI，就像世界不能没有ai“爱”。
+                                     --- Katie 
+          /冬天来了，春天还会远吗？
         </p>
       </footer>
     </main>
